@@ -1,0 +1,111 @@
+{
+ "date": "2026-11-29",
+ "updated": "2026-11-29 19:16",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,668.50",
+   "change": "▲ 132.70 (+3.75%)",
+   "cls": "up",
+   "value": 3668.5
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.01",
+   "change": "▲ 0.34 (+0.33%)",
+   "cls": "up",
+   "value": 104.01
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.936",
+   "change": "▲ 0.088 (+1.82%)",
+   "cls": "up",
+   "value": 4.936
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "23.81",
+   "change": "▼ 2.99 (-11.16%)",
+   "cls": "down",
+   "value": 23.81
+  }
+ ],
+ "calendar": [],
+ "summary": "- 美國爆發2年多來最大宗銀行倒閉案（聯合富達銀行遭接管），引發金融穩定擔憂並推升降息預期，避險情緒升溫顯著利多黃金。\n- 菲律賓指控中國船隻非法從事研究，南海地緣政治緊張情勢微升，為金價提供基本避險支撐。\n- 金正恩傳12月訪中增添東北亞局勢變數，牽動美中角力與區域安全，潛在地緣不確定性有利黃金維持偏多震盪。\n- 以色列政敵展開談判試圖打破選舉僵局，中東內部政治不確定性若暫緩可能微幅抑制極短線避險溢價，但區域衝突風險仍限制金價回檔空間。",
+ "tech": "- **Silently degrading the model's capabilities is sabotage**：這是一篇探討 AI 提供商在未通知下降低 LLM 輸出品質或大幅修改對齊策略的文章，值得注意是因為依賴商業 API 的開發者正面臨嚴重的「模型漂移」問題，直接衝擊現有應用架構的穩定性與評測基準。\n- **PocketBase has moved off GitHub**：這是熱門開源輕量級後端解決方案 PocketBase 宣布將程式碼庫遷離 GitHub 的事件，值得注意是因為它反映出開源維護者對微軟生態集中化與平台依賴的反思，可能推動更多獨立專案走向自建託管。\n- **Optimizing Rustc's next trait solver**：這是一篇深入剖析 Rust 官方編譯器新一代 Trait 解析器效能最佳化的技術文章，值得注意是因為這項重構將解決現有型別檢查的瓶頸，直接影響全球 Rust 開發者的編譯速度與語言表達能力。\n- **Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan**：這是一份指出全球超過半數 WordPress 網站仍運行即將於一月全面停止安全支援（EOL）的舊版 PHP 的調查，值得注意是因為龐大的未修補漏洞將對整個 Web 生態系統帶來顯著的安全與維運風險。\n- **Gmail \"Send as\" ends January 2027**：這是 Google 宣布將於 2027 年關閉 Gmail 自訂 SMTP「另存為寄件者」功能的重大政策調整，值得注意是因為許多依賴此功能進行簡易跨網域發信的系統與開發者，必須提前規劃郵件架構的遷移方案。",
+ "hackernews": [
+  {
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "points": 1338,
+   "comments": 500
+  },
+  {
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "points": 850,
+   "comments": 347
+  },
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "points": 478,
+   "comments": 141
+  },
+  {
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "points": 443,
+   "comments": 239
+  },
+  {
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "points": 409,
+   "comments": 276
+  },
+  {
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "points": 330,
+   "comments": 144
+  },
+  {
+   "title": "Attention Kmart shoppers – music played over the store PA",
+   "url": "https://www.attentionshoppers.net/",
+   "points": 308,
+   "comments": 79
+  },
+  {
+   "title": "Computer Disease (2020)",
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "points": 240,
+   "comments": 96
+  },
+  {
+   "title": "Optimizing Rustc's next trait solver",
+   "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+   "points": 134,
+   "comments": 11
+  },
+  {
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "points": 132,
+   "comments": 49
+  },
+  {
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "url": "https://archive95.net/",
+   "points": 119,
+   "comments": 15
+  },
+  {
+   "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+   "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+   "points": 116,
+   "comments": 41
+  }
+ ]
+}
