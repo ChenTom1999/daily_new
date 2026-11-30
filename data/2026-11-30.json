@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-30",
+ "updated": "2026-11-30 20:11",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,683.00",
+   "change": "▲ 43.40 (+1.19%)",
+   "cls": "up",
+   "value": 3683.0
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.27",
+   "change": "▲ 0.26 (+0.25%)",
+   "cls": "up",
+   "value": 104.27
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.936",
+   "change": "▲ 0.088 (+1.82%)",
+   "cls": "up",
+   "value": 4.936
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "23.63",
+   "change": "▼ 0.18 (-0.76%)",
+   "cls": "down",
+   "value": 23.63
+  }
+ ],
+ "calendar": [
+  {
+   "time": "09:05",
+   "passed": true,
+   "country": "JPY",
+   "title": "BOJ Gov Ueda Speaks",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "GDP m/m",
+   "forecast": "-0.1%",
+   "previous": "0.0%"
+  }
+ ],
+ "summary": "- **美擬對新加坡徵收20%關稅**：貿易保護主義風險蔓延至亞洲盟友，恐推升全球二次通膨預期與市場避險情緒，短線對黃金具避險支撐，但需提防美元同步走強帶來的壓制。\n- **金正恩傳將訪問中國**：中朝高層外交動作增添印太區域地緣政治變數，地緣緊張氛圍微幅升溫，有利於帶動黃金的潛在防禦性避險買盤。\n- **川普推動立法促影視產業回流**：凸顯「美國優先」保護主義基調不變，市場對美國未來政策不確定性及再通膨風險的定價，將為金價提供抗通膨題材與波段波動動能。",
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "points": 878,
+   "comments": 405
+  },
+  {
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "points": 645,
+   "comments": 320
+  },
+  {
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "points": 482,
+   "comments": 412
+  },
+  {
+   "title": "If you want failover to work well, use it often",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "points": 440,
+   "comments": 118
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "points": 397,
+   "comments": 152
+  },
+  {
+   "title": "The Math Behind Counter-Strike Surfing",
+   "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+   "points": 395,
+   "comments": 63
+  },
+  {
+   "title": "Post-quantum encryption adoption",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "points": 310,
+   "comments": 166
+  },
+  {
+   "title": "\"This message has been on the screen for almost two hours now.\"",
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "points": 292,
+   "comments": 175
+  },
+  {
+   "title": "Sudoku's Hidden Rule",
+   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "points": 289,
+   "comments": 134
+  },
+  {
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "points": 275,
+   "comments": 253
+  },
+  {
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "points": 258,
+   "comments": 139
+  },
+  {
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "points": 242,
+   "comments": 84
+  }
+ ]
+}
