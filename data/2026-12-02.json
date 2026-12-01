@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-02",
+ "updated": "2026-12-02 03:42",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,634.90",
+   "change": "▼ 30.90 (-0.84%)",
+   "cls": "down",
+   "value": 3634.9
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.74",
+   "change": "▲ 0.35 (+0.34%)",
+   "cls": "up",
+   "value": 104.74
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.048",
+   "change": "▲ 0.125 (+2.54%)",
+   "cls": "up",
+   "value": 5.048
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "19.40",
+   "change": "▼ 2.56 (-11.66%)",
+   "cls": "down",
+   "value": 19.4
+  }
+ ],
+ "calendar": [
+  {
+   "time": "08:30",
+   "passed": false,
+   "country": "AUD",
+   "title": "GDP q/q",
+   "forecast": "0.5%",
+   "previous": "0.4%"
+  },
+  {
+   "time": "15:30",
+   "passed": false,
+   "country": "CHF",
+   "title": "CPI m/m",
+   "forecast": "-0.2%",
+   "previous": "0.2%"
+  }
+ ],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "points": 784,
+   "comments": 428
+  },
+  {
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/2026",
+   "points": 734,
+   "comments": 324
+  },
+  {
+   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+   "points": 663,
+   "comments": 522
+  },
+  {
+   "title": "Bob's Company",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+   "points": 463,
+   "comments": 263
+  },
+  {
+   "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+   "points": 361,
+   "comments": 157
+  },
+  {
+   "title": "Anthropic suspended us in the most critical time of the year",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "points": 331,
+   "comments": 235
+  },
+  {
+   "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+   "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+   "points": 299,
+   "comments": 176
+  },
+  {
+   "title": "Goals don't work. Rely on your values",
+   "url": "https://adam.ci/train/goals-do-not-work/",
+   "points": 299,
+   "comments": 123
+  },
+  {
+   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "points": 276,
+   "comments": 56
+  },
+  {
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "points": 268,
+   "comments": 139
+  },
+  {
+   "title": "C++ Needs to Catch Up",
+   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "points": 234,
+   "comments": 246
+  },
+  {
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "url": "https://hugo0.com/micromorts",
+   "points": 219,
+   "comments": 124
+  }
+ ]
+}
