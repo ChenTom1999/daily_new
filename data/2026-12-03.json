@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-03",
+ "updated": "2026-12-03 08:51",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,670.60",
+   "change": "▲ 42.90 (+1.18%)",
+   "cls": "up",
+   "value": 3670.6
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.84",
+   "change": "▲ 0.12 (+0.12%)",
+   "cls": "up",
+   "value": 104.84
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.076",
+   "change": "▲ 0.022 (+0.44%)",
+   "cls": "up",
+   "value": 5.076
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "18.38",
+   "change": "▼ 0.88 (-4.57%)",
+   "cls": "down",
+   "value": 18.38
+  }
+ ],
+ "calendar": [],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "points": 1541,
+   "comments": 851
+  },
+  {
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "points": 494,
+   "comments": 147
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "points": 485,
+   "comments": 313
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "points": 392,
+   "comments": 90
+  },
+  {
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "points": 319,
+   "comments": 289
+  },
+  {
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "points": 288,
+   "comments": 836
+  },
+  {
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "points": 197,
+   "comments": 202
+  },
+  {
+   "title": "OpenSSH Post-Quantum Cryptography",
+   "url": "https://www.openssh.org/pq.html",
+   "points": 173,
+   "comments": 15
+  },
+  {
+   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "url": "https://8e9f.github.io/amber_eye/",
+   "points": 170,
+   "comments": 83
+  },
+  {
+   "title": "Ask HN: Who is hiring? (December 2026)",
+   "url": "https://news.ycombinator.com/item?id=50716606",
+   "points": 164,
+   "comments": 200
+  },
+  {
+   "title": "Zig gets improved float parser/formatter",
+   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "points": 156,
+   "comments": 35
+  },
+  {
+   "title": "Laravel Go",
+   "url": "https://github.com/laravel/go",
+   "points": 140,
+   "comments": 116
+  }
+ ]
+}
