@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-04",
+ "updated": "2026-12-04 11:27",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,726.30",
+   "change": "▲ 46.80 (+1.27%)",
+   "cls": "up",
+   "value": 3726.3
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "105.08",
+   "change": "▲ 0.24 (+0.23%)",
+   "cls": "up",
+   "value": 105.08
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.076",
+   "change": "▼ 0.000 (-0.00%)",
+   "cls": "down",
+   "value": 5.076
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "18.46",
+   "change": "▲ 0.08 (+0.44%)",
+   "cls": "up",
+   "value": 18.46
+  }
+ ],
+ "calendar": [
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "Employment Change",
+   "forecast": "19.2K",
+   "previous": "-4.7K"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "Unemployment Rate",
+   "forecast": "6.7%",
+   "previous": "6.7%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "Average Hourly Earnings m/m",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "Non-Farm Employment Change",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "Unemployment Rate",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  }
+ ],
+ "summary": "- 俄羅斯連續空襲基輔並擊中商場造成死傷，俄烏戰況顯著升級，推升市場短線避險情緒，對黃金（XAU/USD）構成利多支撐。\n- 俄羅斯因對話紀錄召見英法大使，俄羅斯與北約大國外交摩擦加劇，地緣政治不確定性提高，有利於黃金維持避險溢價。\n- 胡塞武裝宣稱襲擊沙烏地軍演致海軍高層喪命，中東緊張局勢再度升溫，潛在推高油價與避險買盤，短線利好金價。\n- 金正恩訪中深化雙方同盟關係，東北亞陣營對立與地緣風險隱憂持續，對黃金中長期走勢提供微幅防守性支撐。",
+ "tech": "- **Cloudflare will be fully post-quantum in 2027**：這是 Cloudflare 宣布將在 2027 年全面遷移至後量子密碼學（PQC）的計畫，象徵抗量子加密技術正加速從理論研究走向主流網際網路基礎設施的生產環境落地。\n- **MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model**：這是一款具備原生多模態能力的開源混合專家（MoE）架構模型，展示了開源生態在複雜多模態理解與高效稀疏架構上正持續縮小與頂級閉源模型的差距。\n- **Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090**：這是一項在單張消費級顯卡（RTX 4090）上成功運行 748B 超大模型的技術展示，為大模型記憶體卸載、量化與極限推論優化提供了突破性的工程實踐參考。\n- **Prelude 9B open European model**：這是一個由歐洲團隊發布的 9B 開源語言模型，體現了歐洲積極建立自主 AI 技術棧的趨勢，並為本地端及邊緣運算提供了兼具效能與體積的新開源選擇。\n- **How far behind are open-weight models?**：這是一篇深度評估開源權重模型與前沿閉源模型性能差距的分析報告，為工程團隊在評估自建模型能力邊界、資料隱私與技術選型時提供了關鍵依據。",
+ "hackernews": [
+  {
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "points": 828,
+   "comments": 208
+  },
+  {
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "points": 775,
+   "comments": 411
+  },
+  {
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "points": 696,
+   "comments": 243
+  },
+  {
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "points": 554,
+   "comments": 452
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "points": 431,
+   "comments": 148
+  },
+  {
+   "title": "NixOS 26.11",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "points": 409,
+   "comments": 173
+  },
+  {
+   "title": "Laravel for COBOL",
+   "url": "https://github.com/pihedy/laravel-cobol",
+   "points": 395,
+   "comments": 122
+  },
+  {
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "points": 342,
+   "comments": 55
+  },
+  {
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "points": 235,
+   "comments": 50
+  },
+  {
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "points": 233,
+   "comments": 171
+  },
+  {
+   "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+   "url": "https://playground.archlang.uk/",
+   "points": 195,
+   "comments": 57
+  },
+  {
+   "title": "All software sucks (2007)",
+   "url": "https://harmful.cat-v.org/software/",
+   "points": 189,
+   "comments": 220
+  }
+ ]
+}
