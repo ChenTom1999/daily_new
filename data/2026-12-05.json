@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-05",
+ "updated": "2026-12-05 18:59",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,783.30",
+   "change": "▲ 12.40 (+0.33%)",
+   "cls": "up",
+   "value": 3783.3
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.90",
+   "change": "▼ 0.14 (-0.13%)",
+   "cls": "down",
+   "value": 104.9
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.022",
+   "change": "▼ 0.054 (-1.06%)",
+   "cls": "down",
+   "value": 5.022
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "21.67",
+   "change": "▲ 3.21 (+17.39%)",
+   "cls": "up",
+   "value": 21.67
+  }
+ ],
+ "calendar": [],
+ "summary": "- 美軍戰機於荷莫茲海峽墜毀：中東關鍵戰略航道衝突風險劇增，強烈激發市場避險情緒，對黃金（XAU/USD）短線構成顯著利多。\n- 巴基斯坦礦場遭武裝分子襲擊並挾持外籍人質：新興市場地緣安全威脅升溫，增添區域動盪不確定性，對金價形成溫和偏多支撐。\n- 白宮人事更迭（Mike Waltz 轉任新聞秘書）與前官員波頓入獄：反映美國政局與外交決策圈變動，政治雜音或加劇美元短線震盪，間接牽動黃金走勢。",
+ "tech": "- **AI 重新發現 NSA 早已掌握的密碼學攻擊手法**：探討 AI 是否自主推導出美國國安局在 2015 年就已知的密碼學漏洞，展示了機器學習模型在進階資安分析與複雜數學推論上的強大潛力與風險。\n- **生成式 AI 帶來的「智力債」（Intellectual Debt）**：深入分析工程師依賴 AI 快速生成自己無法完全理解的程式碼所引發的隱形技術債，提醒開發團隊在追求開發速度時需警惕程式碼黑箱化與長期可維護性問題。\n- **Claude 仍易受舊型越獄提示詞（Jailbreak）攻擊**：實測指出頂尖語言模型 Claude 面對已被廣泛討論的舊式提示詞注入攻擊仍會破防，凸顯了當前大型語言模型在安全防護與對齊技術（Alignment）上難以根絕的脆弱性。\n- **基於 Actor 模型且捨棄傳統執行緒的全新作業系統設計**：探討一種完全放棄傳統 Thread 機制、改用 Actor 並發模型的 OS 架構，為低延遲、高並行的新一代系統級軟體工程提供了顛覆性的探索方向。\n- **Weavon：以 Rust 重寫、無需 TeX 即可產出 PDF 的極速輕量版 Pandoc**：這是一個僅 9.3 MB 且相容 99.93% Pandoc 功能的文檔轉換工具，運行速度提升 15 至 50 倍且擺脫肥大的 TeX 依賴，大幅優化了技術寫作與 CI/CD 文檔構建管線。",
+ "hackernews": [
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "points": 902,
+   "comments": 620
+  },
+  {
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "points": 613,
+   "comments": 292
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "points": 588,
+   "comments": 397
+  },
+  {
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "points": 531,
+   "comments": 178
+  },
+  {
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "points": 496,
+   "comments": 356
+  },
+  {
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "points": 443,
+   "comments": 192
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "points": 370,
+   "comments": 217
+  },
+  {
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "points": 335,
+   "comments": 149
+  },
+  {
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "points": 306,
+   "comments": 136
+  },
+  {
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "points": 271,
+   "comments": 105
+  },
+  {
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "points": 253,
+   "comments": 72
+  },
+  {
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "points": 241,
+   "comments": 73
+  }
+ ]
+}
