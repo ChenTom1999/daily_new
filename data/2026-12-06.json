@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-06",
+ "updated": "2026-12-06 18:47",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,783.30",
+   "change": "▲ 12.40 (+0.33%)",
+   "cls": "up",
+   "value": 3783.3
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.90",
+   "change": "▼ 0.14 (-0.13%)",
+   "cls": "down",
+   "value": 104.9
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.022",
+   "change": "▼ 0.054 (-1.06%)",
+   "cls": "down",
+   "value": 5.022
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "21.67",
+   "change": "▲ 3.21 (+17.39%)",
+   "cls": "up",
+   "value": 21.67
+  }
+ ],
+ "calendar": [],
+ "summary": "* **以軍稱空襲擊殺哈瑪斯軍事領袖**：中東衝突再度面臨升級風險，避險情緒升溫短期偏向提振黃金（XAU/USD）買盤支撐。\n* **巴基斯坦礦區遇襲致外籍人士喪生**：突顯南亞區域地緣安全風險，零星恐怖攻擊事件有助維持金價下檔的防禦性買盤。\n* **川普內閣及發言人人選引發政壇關注**：市場持續評估美國新政府未來外交與關稅政策動向，政策不確定性若推升美元震盪，將間接加劇金價短波段波動。",
+ "tech": "* **Mistral Vibe：專為龐大代碼庫打造的程式碼代理（Mistral Vibe: The coding agent for chonky codebases）**：這是 Mistral 推出的全新程式碼代理工具，專門針對超大型專案與龐大代碼庫進行上下文理解最佳化，能大幅提升軟體工程師在複雜系統中進行程式碼導航、重構與自動化開發的效率。\n* **Anthropic 與 OpenAI 針對近期密碼學進展的聯合聲明（Joint statement from Anthropic and OpenAI on recent advances in cryptography）**：這是兩大頂尖 AI 實驗室極其罕見地聯名回應最新密碼學突破的動態，反映了前沿 AI 能力對現行加密技術可能帶來的深遠影響，值得資安與基礎架構工程師高度戒備。\n* **P-256 橢圓曲線加密的潛在危機（Yes, P-256 is probably cooked）**：這是一篇深入剖析目前廣泛應用於 TLS/SSH 等網路安全協議中的 NIST P-256 加密演算法恐面臨破解或安全性失效的技術分析，提醒系統與後端工程師應及早評估並加速遷移至 Ed25519 或後量子加密標準。\n* **AI 代理記憶機制的「苦澀教訓」（The bitter lesson for agent memory）**：這篇文章將 Rich Sutton 著名的「苦澀的教訓」套用於 AI Agent 架構，指出依賴人為精巧設計的外掛記憶機制終將落後於通用算力與原生上下文擴展，為正在構建自主代理與 RAG 系統的開發者提供了關鍵的架構反思。\n* **MAI Transcribe 2.5 語音辨識模型發布（MAI Transcribe 2.5: The new frontier of speech recognition）**：這是新一代語音轉文字（STT）技術的最新進展，在長語音辨識準確度、雜訊抑制與低延遲表現上顯著提升，適合需要整合語音輸入介面與多模態應用的開發團隊評估採用。",
+ "hackernews": [
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "points": 1109,
+   "comments": 745
+  },
+  {
+   "title": "Owls in Towels",
+   "url": "https://owlsintowels.org/",
+   "points": 481,
+   "comments": 48
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "points": 422,
+   "comments": 145
+  },
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "points": 339,
+   "comments": 113
+  },
+  {
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "points": 327,
+   "comments": 173
+  },
+  {
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
+   "points": 321,
+   "comments": 67
+  },
+  {
+   "title": "The need for at least a third mobile OS option",
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "points": 283,
+   "comments": 208
+  },
+  {
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "points": 235,
+   "comments": 68
+  },
+  {
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "points": 213,
+   "comments": 36
+  },
+  {
+   "title": "Cryptography rumors are getting more specific",
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "points": 204,
+   "comments": 135
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "points": 204,
+   "comments": 69
+  },
+  {
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "points": 175,
+   "comments": 68
+  }
+ ]
+}
