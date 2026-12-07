@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-07",
+ "updated": "2026-12-07 20:03",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,798.10",
+   "change": "▲ 14.80 (+0.39%)",
+   "cls": "up",
+   "value": 3798.1
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.59",
+   "change": "▼ 0.31 (-0.30%)",
+   "cls": "down",
+   "value": 104.59
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.022",
+   "change": "▼ 0.054 (-1.06%)",
+   "cls": "down",
+   "value": 5.022
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "21.85",
+   "change": "▲ 0.18 (+0.83%)",
+   "cls": "up",
+   "value": 21.85
+  }
+ ],
+ "calendar": [
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "EUR",
+   "title": "ECB President-Designate Hernandez de Cos Speaks",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "points": 934,
+   "comments": 323
+  },
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "points": 639,
+   "comments": 187
+  },
+  {
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "points": 554,
+   "comments": 91
+  },
+  {
+   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+   "url": "https://chetaslua.github.io/pelican-ride/",
+   "points": 538,
+   "comments": 112
+  },
+  {
+   "title": "I randomly started caring about coconut water",
+   "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+   "points": 471,
+   "comments": 314
+  },
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "points": 460,
+   "comments": 126
+  },
+  {
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "points": 423,
+   "comments": 278
+  },
+  {
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "points": 355,
+   "comments": 355
+  },
+  {
+   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+   "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "points": 345,
+   "comments": 157
+  },
+  {
+   "title": "Hardware design rules you should never break",
+   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+   "points": 320,
+   "comments": 89
+  },
+  {
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "points": 196,
+   "comments": 68
+  },
+  {
+   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+   "points": 177,
+   "comments": 62
+  }
+ ]
+}
