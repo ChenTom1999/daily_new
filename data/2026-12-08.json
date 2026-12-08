@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-08",
+ "updated": "2026-12-08 21:32",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,790.80",
+   "change": "▲ 6.00 (+0.16%)",
+   "cls": "up",
+   "value": 3790.8
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.87",
+   "change": "▲ 0.23 (+0.22%)",
+   "cls": "up",
+   "value": 104.87
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.004",
+   "change": "▼ 0.018 (-0.36%)",
+   "cls": "down",
+   "value": 5.004
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "22.28",
+   "change": "▼ 0.98 (-4.21%)",
+   "cls": "down",
+   "value": 22.28
+  }
+ ],
+ "calendar": [
+  {
+   "time": "11:30",
+   "passed": true,
+   "country": "AUD",
+   "title": "Cash Rate",
+   "forecast": "4.85%",
+   "previous": "4.85%"
+  },
+  {
+   "time": "11:30",
+   "passed": true,
+   "country": "AUD",
+   "title": "RBA Rate Statement",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "12:30",
+   "passed": true,
+   "country": "AUD",
+   "title": "RBA Press Conference",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "points": 1134,
+   "comments": 131
+  },
+  {
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "points": 811,
+   "comments": 711
+  },
+  {
+   "title": "Ten years ago I asked HN for help",
+   "url": "https://news.ycombinator.com/item?id=50805617",
+   "points": 674,
+   "comments": 106
+  },
+  {
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "points": 668,
+   "comments": 154
+  },
+  {
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "points": 608,
+   "comments": 326
+  },
+  {
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "points": 563,
+   "comments": 151
+  },
+  {
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "points": 432,
+   "comments": 378
+  },
+  {
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "points": 413,
+   "comments": 89
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "points": 405,
+   "comments": 365
+  },
+  {
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "points": 403,
+   "comments": 234
+  },
+  {
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "points": 388,
+   "comments": 112
+  },
+  {
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "points": 313,
+   "comments": 108
+  }
+ ]
+}
