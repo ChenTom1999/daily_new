@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-09",
+ "updated": "2026-12-09 23:20",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,816.90",
+   "change": "▲ 19.80 (+0.52%)",
+   "cls": "up",
+   "value": 3816.9
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "104.68",
+   "change": "▼ 0.06 (-0.06%)",
+   "cls": "down",
+   "value": 104.68
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.983",
+   "change": "▼ 0.021 (-0.42%)",
+   "cls": "down",
+   "value": 4.983
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "20.79",
+   "change": "▼ 1.04 (-4.76%)",
+   "cls": "down",
+   "value": 20.79
+  }
+ ],
+ "calendar": [
+  {
+   "time": "09:00",
+   "passed": true,
+   "country": "NZD",
+   "title": "Official Cash Rate",
+   "forecast": "3.00%",
+   "previous": "2.75%"
+  },
+  {
+   "time": "09:00",
+   "passed": true,
+   "country": "NZD",
+   "title": "RBNZ Monetary Policy Statement",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "09:00",
+   "passed": true,
+   "country": "NZD",
+   "title": "RBNZ Rate Statement",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "10:00",
+   "passed": true,
+   "country": "NZD",
+   "title": "RBNZ Press Conference",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "22:45",
+   "passed": true,
+   "country": "CAD",
+   "title": "BOC Rate Statement",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "22:45",
+   "passed": true,
+   "country": "CAD",
+   "title": "Overnight Rate",
+   "forecast": "2.75%",
+   "previous": "2.50%"
+  },
+  {
+   "time": "23:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "BOC Press Conference",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "summary": "- 胡塞武裝襲擊沙烏地首都利雅德高樓造成傷亡，中東衝突擴大風險急遽升溫，刺激避險情緒，短線**利多黃金**。\n- 俄羅斯對烏克蘭發動致命襲擊造成數十人喪生，俄烏地緣局勢未見緩和，提供地緣政治風險溢價，持續**支撐金價**。\n- 美國國防授權法案擬納入對中晶片出口新限制，美中科技貿易摩擦升溫隱憂加劇市場不確定性，整體**偏多黃金**。\n- 菲越深化國防合作簽署後勤支援備忘錄，反映南海區域抗衡局勢延續，微幅挹注避險情緒，**有利黃金抗跌**。",
+ "tech": "* **On Donald Knuth’s lecture “Claude and The Art of Computer Programming”**：這是一篇討論計算機科學權威 Donald Knuth 針對 AI 模型 Claude 及其經典著作發表演講的心得分析，值得注意是因為它展現了頂尖理論電腦學家如何看待當代大語言模型的演算法推論極限與程式能力。\n* **Anneal – Formal verification for Rust programs in Lean 4**：這是一個使用定理證明器 Lean 4 為 Rust 程式進行形式化驗證的工具，值得注意是因為它將記憶體安全語言與嚴格的數學正確性證明結合，能為高安全性關鍵系統提供更強大的零缺陷保障。\n* **Cloudflare CLI (cf) 1.0 is now generally available**：這是 Cloudflare 正式推出的官方統一命令列工具 1.0 版本，值得注意是因為它能顯著簡化工程師管理邊緣運算（Workers）、DNS 與雲端網路資源的自動化開發與部署流程。\n* **Local LLM development is here?**：這是一篇探討在本地端環境直接開發與運行大型語言模型生態系的技術討論，值得注意是因為它反映了開發者正積極尋求脫離雲端 API 依賴、轉向高隱私與低成本的邊緣 AI 實踐趨勢。\n* **State of AI, 2026**：這是一份深入分析未來數年人工智慧模型演進與技術落地走向的預測文章，值得注意是因為它能幫助軟體工程師與技術決策者提早評估 AI 能力邊界與未來的架構選型。",
+ "hackernews": [
+  {
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "points": 1190,
+   "comments": 549
+  },
+  {
+   "title": "Ask HN: I'm burned out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "points": 1005,
+   "comments": 548
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "points": 978,
+   "comments": 628
+  },
+  {
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "points": 557,
+   "comments": 163
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "points": 539,
+   "comments": 182
+  },
+  {
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "points": 457,
+   "comments": 111
+  },
+  {
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "points": 433,
+   "comments": 381
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "points": 422,
+   "comments": 171
+  },
+  {
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "points": 312,
+   "comments": 752
+  },
+  {
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "points": 310,
+   "comments": 108
+  },
+  {
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "points": 308,
+   "comments": 140
+  },
+  {
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "points": 231,
+   "comments": 71
+  }
+ ]
+}
