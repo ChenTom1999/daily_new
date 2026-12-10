@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-11",
+ "updated": "2026-12-11 01:08",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,760.10",
+   "change": "▼ 41.70 (-1.10%)",
+   "cls": "down",
+   "value": 3760.1
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "105.36",
+   "change": "▲ 0.71 (+0.68%)",
+   "cls": "up",
+   "value": 105.36
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.913",
+   "change": "▼ 0.024 (-0.49%)",
+   "cls": "down",
+   "value": 4.913
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "24.28",
+   "change": "▲ 3.55 (+17.12%)",
+   "cls": "up",
+   "value": 24.28
+  }
+ ],
+ "calendar": [
+  {
+   "time": "15:00",
+   "passed": false,
+   "country": "GBP",
+   "title": "GDP m/m",
+   "forecast": "0.1%",
+   "previous": "0.2%"
+  }
+ ],
+ "summary": "* 美國11月CPI符合預期（年增3.7%、月減0.1%），通膨壓力未超預期升溫，令聯準會政策預期保持穩定，對黃金屬中性偏溫和支撐。\n* 美國初領失業金人數升至19.3萬人但整體仍偏低，勞動市場具韌性可能支撐美元與美債殖利率，短線對金價帶來上行壓制。\n* 普丁稱奪取烏東「不可避免」且美俄罕見接觸，地緣政治緊張局勢延續，短線持續為黃金提供避險買盤的下檔支撐。\n* 川普釋出延長美中貿易休戰訊號並將與習近平會晤，市場避險情緒降溫、風險偏好回升，可能壓抑黃金避險買氣。",
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "points": 2052,
+   "comments": 450
+  },
+  {
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "points": 1245,
+   "comments": 504
+  },
+  {
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "points": 757,
+   "comments": 464
+  },
+  {
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "url": "https://maccus.fr/en/theta-danish-social-network/",
+   "points": 585,
+   "comments": 273
+  },
+  {
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "url": "https://olo-desktop.com/",
+   "points": 534,
+   "comments": 260
+  },
+  {
+   "title": "Run iOS 27 as an App on Android",
+   "url": "https://github.com/tiann/iDroid",
+   "points": 433,
+   "comments": 145
+  },
+  {
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "points": 354,
+   "comments": 56
+  },
+  {
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "points": 318,
+   "comments": 120
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "points": 305,
+   "comments": 188
+  },
+  {
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "points": 273,
+   "comments": 85
+  },
+  {
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "points": 212,
+   "comments": 51
+  },
+  {
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "points": 210,
+   "comments": 90
+  }
+ ]
+}
