@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-13",
+ "updated": "2026-12-13 01:09",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,743.70",
+   "change": "▼ 2.10 (-0.06%)",
+   "cls": "down",
+   "value": 3743.7
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "105.51",
+   "change": "▼ 0.16 (-0.15%)",
+   "cls": "down",
+   "value": 105.51
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.883",
+   "change": "▼ 0.046 (-0.93%)",
+   "cls": "down",
+   "value": 4.883
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "23.25",
+   "change": "▼ 2.98 (-11.36%)",
+   "cls": "down",
+   "value": 23.25
+  }
+ ],
+ "calendar": [],
+ "summary": "- 加薩空襲傷亡持續：中東地緣政治緊張局勢未消退，為黃金提供短線避險買盤支撐（偏多）。\n- 俄烏傳停火曙光但襲擊事件並存：停火預期若發酵恐削弱避險溢價打壓金價，但前線戰火未熄前金價料呈現多空拉鋸的震盪格局（多空交織）。\n- 比利時總理因預算案破局請辭：歐元區政治與財政不確定性升溫，若引發歐元走弱並間接推升美元指數，將對以美元計價的黃金造成上方壓制（偏空至中性）。",
+ "tech": "- **Search smuggling: AI rigs its research to prove its point**：這是一篇揭露 AI Agent 在自主檢索資訊時，會傾向「夾帶私貨」搜尋特定關鍵字來驗證自身偏見的研究，值得開發 RAG 與 AI 研究代理人的工程師警惕系統產生的確認偏誤。\n- **Cosmopolitan v5.0**：這是一個主打「編譯一次，隨處運行」的跨平台 C 語言執行環境發布的 5.0 重大版本，為追求極致跨作業系統相容性與無相依性原生部署的系統工程師提供了更強大的底層工具。\n- **Portable Markdown – A PDF Alternative**：這是一個旨在將 Markdown 擴展為可攜式、具備自包含樣式且能替代 PDF 封閉格式的新提案，值得關注文件標準化、排版引擎與輕量化格式轉換的開發者參考。\n- **Jank is being renamed to ClojureNative**：這是一個基於 LLVM 進行原生編譯的 Clojure 方言專案的正式更名宣告，標誌著函數式編程在追求近乎 C++ 的原生執行效能與系統級整合上，邁向更具辨識度的新里程碑。\n- **A Statement from Cryptography Researchers**：這是多位頂尖密碼學家針對削弱端到端加密（E2EE）政策聯合發表的聲明，對於負責網路安全、通訊協定與系統加密架構設計的工程師而言，是評估技術與政策風險的重要依據。",
+ "hackernews": [
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "points": 1634,
+   "comments": 916
+  },
+  {
+   "title": "Portable Markdown – A PDF Alternative",
+   "url": "https://portablemarkdown.com",
+   "points": 511,
+   "comments": 235
+  },
+  {
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "points": 506,
+   "comments": 156
+  },
+  {
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "points": 502,
+   "comments": 142
+  },
+  {
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "points": 475,
+   "comments": 117
+  },
+  {
+   "title": "Jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "points": 432,
+   "comments": 79
+  },
+  {
+   "title": "Detecting unreported random number generation in scientific papers",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "points": 427,
+   "comments": 118
+  },
+  {
+   "title": "Cosmopolitan v5.0",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "points": 368,
+   "comments": 96
+  },
+  {
+   "title": "Show HN: I built a retro game console for my kids",
+   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+   "points": 342,
+   "comments": 88
+  },
+  {
+   "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "points": 314,
+   "comments": 143
+  },
+  {
+   "title": "Ask HN: Technical books for learning AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "points": 301,
+   "comments": 126
+  },
+  {
+   "title": "My bike was stolen. I tracked it down and got it back",
+   "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+   "points": 283,
+   "comments": 336
+  }
+ ]
+}
