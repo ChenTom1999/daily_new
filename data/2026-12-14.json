@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-14",
+ "updated": "2026-12-14 00:24",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,743.70",
+   "change": "▼ 2.10 (-0.06%)",
+   "cls": "down",
+   "value": 3743.7
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "105.51",
+   "change": "▼ 0.16 (-0.15%)",
+   "cls": "down",
+   "value": 105.51
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.883",
+   "change": "▼ 0.046 (-0.93%)",
+   "cls": "down",
+   "value": 4.883
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "23.25",
+   "change": "▼ 2.98 (-11.36%)",
+   "cls": "down",
+   "value": 23.25
+  }
+ ],
+ "calendar": [
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "CPI m/m",
+   "forecast": "-0.4%",
+   "previous": "0.2%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "Median CPI y/y",
+   "forecast": "2.1%",
+   "previous": "2.0%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "Trimmed CPI y/y",
+   "forecast": "1.9%",
+   "previous": "1.8%"
+  }
+ ],
+ "summary": "- 澤倫斯基於G20前夕警告俄軍攻擊，俄烏地緣局勢緊張推升避險買盤，短期利多黃金。\n- 美國共和黨贏得眾議院最後席次底定多數優勢，市場預期政策偏向財政僵局或利多美元，可能對金價造成反彈壓制。\n- 以色列新政府將調查哈瑪斯恐攻疏失，中東地緣不確定性持續存在，提供黃金下檔避險支撐。",
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "points": 822,
+   "comments": 195
+  },
+  {
+   "title": "I found re-used images in Alzheimer's papers",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "points": 626,
+   "comments": 279
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "points": 590,
+   "comments": 554
+  },
+  {
+   "title": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "points": 437,
+   "comments": 238
+  },
+  {
+   "title": "Cat Petting Simulator",
+   "url": "https://pet-the-cat.pages.dev/",
+   "points": 406,
+   "comments": 131
+  },
+  {
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "points": 390,
+   "comments": 434
+  },
+  {
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "points": 378,
+   "comments": 114
+  },
+  {
+   "title": "Ask HN: What are you optimistic about?",
+   "url": "https://news.ycombinator.com/item?id=50872798",
+   "points": 376,
+   "comments": 761
+  },
+  {
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "points": 370,
+   "comments": 77
+  },
+  {
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "points": 271,
+   "comments": 168
+  },
+  {
+   "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+   "points": 262,
+   "comments": 61
+  },
+  {
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "points": 255,
+   "comments": 168
+  }
+ ]
+}
