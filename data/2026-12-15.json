@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-15",
+ "updated": "2026-12-15 01:52",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,685.90",
+   "change": "▼ 57.80 (-1.54%)",
+   "cls": "down",
+   "value": 3685.9
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "105.89",
+   "change": "▲ 0.38 (+0.36%)",
+   "cls": "up",
+   "value": 105.89
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.855",
+   "change": "▼ 0.028 (-0.57%)",
+   "cls": "down",
+   "value": 4.855
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "24.17",
+   "change": "▲ 0.92 (+3.96%)",
+   "cls": "up",
+   "value": 24.17
+  }
+ ],
+ "calendar": [
+  {
+   "time": "15:00",
+   "passed": false,
+   "country": "GBP",
+   "title": "Unemployment Rate",
+   "forecast": "4.6%",
+   "previous": "4.6%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "Core PPI m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "PPI m/m",
+   "forecast": "-0.2%",
+   "previous": "0.3%"
+  }
+ ],
+ "summary": "- 俄羅斯證實耶誕與新年假期在烏克蘭暫時停火，地緣衝突短線降溫、削弱市場避險情緒，黃金面臨回檔壓力（偏空）。\n- 川普與習近平傳將於G20峰會後會晤共進晚餐，若美中經貿與外交釋出緩和訊號，將壓抑黃金避險買盤（觀望偏空）。\n- 俄外長缺席G20領袖合照凸顯美俄關係依然僵持，地緣陣營對立未根本緩解，為金價提供潛在避險支撐並限制跌幅（限制下行）。",
+ "tech": "* **DeepSeek-v4.1-Flash-1214**：這是開源大模型團隊 DeepSeek 推出的最新輕量高速模型，因在極低推論延遲與成本下仍維持高水準效能，成為工程師評估落地應用與邊緣推論的新焦點。\n* **HashiCorp HCP Terraform 持續性服務中斷**：這是 HashiCorp 託管的 Terraform 雲端基礎設施服務在週末後仍無法復原的重大當機事件，由於它是眾多企業 CI/CD 與自動化部署的核心，對雲端工程團隊的維運造成嚴重衝擊。\n* **GitHub Sponsors 拖欠開源開發者贊助款**：這是開源社群揭露 GitHub Sponsors 平台長期延遲或未能正常支付數千美元款項給維護者的爭議，直接影響開源軟體生態系的經濟信任與永續發展。\n* **Google Antigravity CLI 嚴重的磁碟異常寫入**：這是一個揭露 Google CLI 工具在 3.5 小時內為記錄 25 MB 背景日誌卻寫入高達 287 GB 資料的臭蟲討論，提醒軟體工程師注意背景工具若缺乏 I/O 節流與緩衝設計，恐對使用者 SSD 造成致命性耗損。\n* **GPUI Kit 1.0 正式發布**：這是基於高速編輯器 Zed 底層 GPU 加速渲染引擎「GPUI」所構建的首個 UI 元件庫，為 Rust 開發者提供了一套能打造高反應速度、硬體加速原生桌面應用程式的全新選擇。",
+ "hackernews": [
+  {
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "points": 1344,
+   "comments": 202
+  },
+  {
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "points": 1242,
+   "comments": 574
+  },
+  {
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "points": 346,
+   "comments": 157
+  },
+  {
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "url": "https://status.hashicorp.com",
+   "points": 293,
+   "comments": 174
+  },
+  {
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "points": 287,
+   "comments": 337
+  },
+  {
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "points": 135,
+   "comments": 53
+  },
+  {
+   "title": "Algorithmic Wage Experiments Destabilize Nursing",
+   "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+   "points": 122,
+   "comments": 85
+  },
+  {
+   "title": "Advent of NT4",
+   "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+   "points": 91,
+   "comments": 26
+  },
+  {
+   "title": "GPUI Kit 1.0",
+   "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+   "points": 86,
+   "comments": 21
+  },
+  {
+   "title": "Strudel Flow: a flow-based musical sequencer",
+   "url": "https://xyflow.com/strudel-flow",
+   "points": 84,
+   "comments": 17
+  },
+  {
+   "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+   "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
+   "points": 68,
+   "comments": 18
+  },
+  {
+   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "points": 67,
+   "comments": 18
+  }
+ ]
+}
