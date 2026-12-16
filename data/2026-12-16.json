@@ -1,40 +1,40 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 05:59",
+ "updated": "2026-12-16 21:52",
  "markets": [
   {
    "label": "黃金 · GOLD",
-   "price": "3,726.60",
-   "change": "▲ 37.00 (+1.00%)",
-   "cls": "up",
-   "value": 3726.6
+   "price": "3,661.20",
+   "change": "▼ 76.90 (-2.06%)",
+   "cls": "down",
+   "value": 3661.2
   },
   {
    "label": "美元指數 DXY",
-   "price": "105.81",
-   "change": "▼ 0.11 (-0.11%)",
-   "cls": "down",
-   "value": 105.81
+   "price": "106.30",
+   "change": "▲ 0.58 (+0.55%)",
+   "cls": "up",
+   "value": 106.3
   },
   {
    "label": "美債10年殖利率",
-   "price": "4.839",
-   "change": "▼ 0.020 (-0.41%)",
-   "cls": "down",
-   "value": 4.839
+   "price": "4.871",
+   "change": "▲ 0.032 (+0.66%)",
+   "cls": "up",
+   "value": 4.871
   },
   {
    "label": "VIX 恐慌指數",
-   "price": "25.40",
-   "change": "▲ 0.79 (+3.21%)",
-   "cls": "up",
-   "value": 25.4
+   "price": "24.36",
+   "change": "▼ 1.04 (-4.09%)",
+   "cls": "down",
+   "value": 24.36
   }
  ],
  "calendar": [
   {
    "time": "15:00",
-   "passed": false,
+   "passed": true,
    "country": "GBP",
    "title": "CPI y/y",
    "forecast": "3.7%",
@@ -42,7 +42,7 @@
   },
   {
    "time": "21:30",
-   "passed": false,
+   "passed": true,
    "country": "USD",
    "title": "Core Retail Sales m/m",
    "forecast": "-0.1%",
@@ -50,87 +50,87 @@
   },
   {
    "time": "21:30",
-   "passed": false,
+   "passed": true,
    "country": "USD",
    "title": "Retail Sales m/m",
    "forecast": "0.0%",
    "previous": "0.2%"
   }
  ],
- "summary": "- 俄烏進行開戰以來最大規模換俘，地緣衝突出現局限性緩和跡象，短線可能輕微壓制黃金的避險買盤。\n- 烏克蘭冬季核事故風險升高獲挪威金援，凸顯戰區核安全隱憂依然嚴峻，為黃金回調提供下檔避險支撐。\n- G20場邊美印簽署臨時貿易協定降低關稅阻力，市場風險偏好略有回溫，邊際削弱黃金作為防禦性資產的需求。\n- 菲律賓副總統彈劾案表決引發警力全面戒備，新興市場區域政治動盪增添微幅避險情緒，對金價形成低檔邊際支撐。",
- "tech": "- **OpenPilot 1.0**：知名開源自動駕駛系統 comma.ai 正式發布 1.0 里程碑版本，標誌著開源端對端深度學習駕駛輔助技術已達生產級的成熟度，是自動駕駛與機器人領域的重要進展。\n- **Go Contributions in the LLM Era**：Go 官方團隊探討 LLM 生成程式碼對專案貢獻的影響，深入分析生成式 AI 普及後維護者面臨的審查負擔與品質挑戰，對開源生態與軟體工程實踐極具啟發性。\n- **The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB**：這篇實戰分析揭露了引入 Anthropic 與 OpenAI 官方 Go SDK 導致執行檔暴增 75 MB 的現象，指出現今主流 LLM 工具鏈在程式碼自動生成與過度抽象上的臃腫問題，值得後端開發者警惕。\n- **Fibmalloc, the new fastest general-purpose memory allocator**：號稱超越 mimalloc 與 jemalloc 的全新通用記憶體分配器 Fibmalloc 開源亮相，對追求極致延遲與高併發吞吐量的系統底層工程師相當值得關注與評測。\n- **Researcher releases iOS zero-day after no response from Apple**：資安研究員因蘋果公司未積極回應而公開可取得高權限的 iOS 零時差漏洞細節，除了涉及重大行動端底層安全風險，也再次引發對大廠漏洞回報與揭露機制的檢討。",
+ "summary": "- **俄烏啟動開戰以來最大規模換俘且美特使介入**：和平談判與停火預期升溫，削弱避險買盤，短線對黃金構成回檔壓力。\n- **川普稱普丁有意和談但澤倫斯基不願、G20盟友現裂痕**：美歐對俄立場分歧凸顯地緣政治後續走向仍具變數，限制金價下行空間。\n- **歐元區12月PMI降至51.3顯示成長放緩**：經濟降溫強化歐洲央行降息預期，容易推升美元指數，短線壓抑以美元計價的黃金。\n- **北韓朝黃海發射數枚短程彈道飛彈**：東亞局勢再度緊繃，小幅刺激市場短線避險情緒，為金價提供下檔支撐。",
+ "tech": "* **OpenPilot 1.0**：知名開源自動駕駛系統正式邁入 1.0 里程碑，象徵以視覺神經網路為核心的開源自駕技術已具備高度成熟度與生產級穩定性，值得智慧車載與邊緣 AI 開發者關注。\n* **Go Contributions in the LLM Era**：Go 語言團隊探討生成式 AI 帶來的低品質 PR 洪流與維護挑戰，是所有開源專案維護者與軟體團隊在制定程式碼審查（Code Review）規範時的關鍵參考。\n* **10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports**：最新研究顯示 AI 在生成完整電腦斷層（CT）報告時有高達 81-93% 的失敗率，提醒工程師在醫療或高風險領域落地 AI 與 LLM 時需審慎評估其幻覺與實際可靠性。\n* **AI attack tools are making margin calls on tech debt**：探討攻擊者如何利用 AI 自動化工具大規模挖掘未修補的漏洞，顯示 AI 攻擊技術正在大幅提高團隊忽視技術債與資安修補的代價。\n* **Volumetric clouds in WebGL 2, rendered in real time in the browser**：這是一項在瀏覽器中利用 WebGL 2 即時渲染逼真體積雲的技術展示，展現了網頁端高效能著色器（Shader）與圖形演算法在無需外部外掛下的運算潛力。",
  "hackernews": [
   {
    "title": "Researcher releases iOS zero-day after no response from Apple",
    "url": "https://github.com/lostfnm/hotd0g",
-   "points": 1410,
-   "comments": 682
-  },
-  {
-   "title": "Principles of Loop Engineering",
-   "url": "https://jonathannen.com/principles-of-loop-engineering/",
-   "points": 476,
-   "comments": 318
-  },
-  {
-   "title": "Ask HN: How do I stop getting dumber",
-   "url": "https://news.ycombinator.com/item?id=50906074",
-   "points": 468,
-   "comments": 348
+   "points": 2316,
+   "comments": 1162
   },
   {
    "title": "OpenPilot 1.0",
    "url": "https://blog.comma.ai/openpilot1.0/",
-   "points": 336,
-   "comments": 108
+   "points": 956,
+   "comments": 333
+  },
+  {
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "points": 932,
+   "comments": 313
+  },
+  {
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "points": 804,
+   "comments": 231
+  },
+  {
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "points": 488,
+   "comments": 141
   },
   {
    "title": "Go Contributions in the LLM Era",
    "url": "https://go.dev/blog/llm-era",
-   "points": 246,
-   "comments": 68
+   "points": 462,
+   "comments": 168
   },
   {
-   "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-   "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-   "points": 160,
-   "comments": 59
+   "title": "I figured out how to handle cell phones in my classroom",
+   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+   "points": 445,
+   "comments": 353
   },
   {
-   "title": "ZRuby: A Ruby Implementation in Zig",
-   "url": "https://github.com/tenderlove/zruby",
-   "points": 160,
-   "comments": 28
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "points": 377,
+   "comments": 110
   },
   {
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "url": "https://news.ycombinator.com/item?id=50908326",
-   "points": 150,
-   "comments": 151
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "points": 366,
+   "comments": 207
   },
   {
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "url": "https://jo3-l.dev/posts/chonky-sdk/",
-   "points": 129,
-   "comments": 65
+   "title": "AI was cheap until we couldn't work without it",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "points": 313,
+   "comments": 342
   },
   {
-   "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-   "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-   "points": 122,
-   "comments": 88
+   "title": "AI attack tools are making margin calls on tech debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "points": 305,
+   "comments": 204
   },
   {
-   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-   "url": "https://github.com/rfgplk/fibmalloc",
-   "points": 110,
-   "comments": 28
-  },
-  {
-   "title": "This Weight Does Not Spark Joy",
-   "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-   "points": 93,
-   "comments": 15
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "url": "https://cloud-lab-lovis.vercel.app",
+   "points": 171,
+   "comments": 29
   }
  ]
 }
