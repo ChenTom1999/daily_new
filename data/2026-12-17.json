@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-17",
+ "updated": "2026-12-17 16:43",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,693.10",
+   "change": "▲ 54.30 (+1.49%)",
+   "cls": "up",
+   "value": 3693.1
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.40",
+   "change": "▼ 0.22 (-0.20%)",
+   "cls": "down",
+   "value": 106.4
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.895",
+   "change": "▲ 0.056 (+1.16%)",
+   "cls": "up",
+   "value": 4.895
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "22.59",
+   "change": "▼ 1.18 (-4.96%)",
+   "cls": "down",
+   "value": 22.59
+  }
+ ],
+ "calendar": [
+  {
+   "time": "05:45",
+   "passed": true,
+   "country": "NZD",
+   "title": "GDP q/q",
+   "forecast": "0.5%",
+   "previous": "0.2%"
+  },
+  {
+   "time": "08:30",
+   "passed": true,
+   "country": "AUD",
+   "title": "Employment Change",
+   "forecast": "21.5K",
+   "previous": "-43.5K"
+  },
+  {
+   "time": "08:30",
+   "passed": true,
+   "country": "AUD",
+   "title": "Unemployment Rate",
+   "forecast": "4.9%",
+   "previous": "4.9%"
+  },
+  {
+   "time": "20:00",
+   "passed": false,
+   "country": "GBP",
+   "title": "Monetary Policy Summary",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "20:00",
+   "passed": false,
+   "country": "GBP",
+   "title": "MPC Official Bank Rate Votes",
+   "forecast": "5-0-4",
+   "previous": "9-0-0"
+  },
+  {
+   "time": "20:00",
+   "passed": false,
+   "country": "GBP",
+   "title": "Official Bank Rate",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "time": "21:15",
+   "passed": false,
+   "country": "EUR",
+   "title": "Main Refinancing Rate",
+   "forecast": "2.90%",
+   "previous": "2.65%"
+  },
+  {
+   "time": "21:15",
+   "passed": false,
+   "country": "EUR",
+   "title": "Monetary Policy Statement",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "21:45",
+   "passed": false,
+   "country": "EUR",
+   "title": "ECB Press Conference",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "summary": "* 以色列砲火導致南敘利亞境內4名聯合國維和人員喪生，中東局勢再度升溫，推動市場避險情緒，對黃金帶來短線支撐（偏多）。\n* 澤倫斯基反駁川普指稱烏克蘭不願和談之言論，顯示俄烏停火進展具高度不確定性，地緣政治風險溢價未退，有利金價維持高位（偏多）。\n* 外媒披露川普政府疑透過爭議人士向伊朗傳話，反映美國未來中東政策與美伊關係走向仍不明朗，增添市場觀望氛圍與金價波動（偏中性至震盪）。\n* 川普否決艾普斯坦檔案透明法案引發與國會潛在衝突，美國國內政局不確定性微幅上升，若進一步引發政壇動盪將小幅提振避險買盤（輕微偏多）。",
+ "tech": "- **Linux privilege escalation on every kernel from v4.20**：這是一個影響自 v4.20 起所有 Linux 核心版本的本機特權提升漏洞，因影響範圍極廣且能直接取得 root 權限，系統維運與基礎設施工程師需立即評估升級修補。\n- **Redis confirms breach: 8.4 MB of backups from 26 customer databases taken**：這是 Redis 官方確認其雲端管理環境遭入侵並外洩部分客戶備份的資安事故，值得所有依賴託管資料庫與雲端基礎架構的後端工程師警惕供應鏈與存取控制風險。\n- **Gemini Titanium**：這是 Google 傳出針對高效能與特殊運算場景設計的 Gemini 系列新模型或硬體優化方案，值得關注大型語言模型在極限推論能力與架構演進的最新技術動向。\n- **Opensky – Open-source alternative to OpenAI Skydive**：這是一個旨在替代 OpenAI 內部工具 Skydive 的開源專案，讓 AI 開發者能在開源與自託管環境中獲得同等水準的工具鏈支援，降低對封閉生態系的依賴。\n- **Tapping Don't Allow did not stop an app from accessing camera in iOS**：這是一項揭露使用者在 iOS 系統明確拒絕權限後、App 仍可能繞過限制存取相機的系統漏洞，直接衝擊行動端既有的沙盒隱私信任模型，值得 App 開發者與資安人員關注。",
+ "hackernews": [
+  {
+   "title": "The end of Anna's Archive",
+   "url": "https://annas-archive.gl/",
+   "points": 3047,
+   "comments": 738
+  },
+  {
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "points": 1394,
+   "comments": 553
+  },
+  {
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "points": 1140,
+   "comments": 305
+  },
+  {
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "points": 701,
+   "comments": 314
+  },
+  {
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "points": 509,
+   "comments": 123
+  },
+  {
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "points": 492,
+   "comments": 363
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "points": 488,
+   "comments": 206
+  },
+  {
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "points": 471,
+   "comments": 224
+  },
+  {
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "points": 439,
+   "comments": 125
+  },
+  {
+   "title": "Windscribe Is Leaving Canada",
+   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "points": 393,
+   "comments": 62
+  },
+  {
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "points": 374,
+   "comments": 137
+  },
+  {
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "points": 348,
+   "comments": 85
+  }
+ ]
+}
