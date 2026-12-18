@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-18",
+ "updated": "2026-12-18 16:36",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,688.90",
+   "change": "▼ 45.70 (-1.22%)",
+   "cls": "down",
+   "value": 3688.9
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.08",
+   "change": "▲ 0.03 (+0.03%)",
+   "cls": "up",
+   "value": 106.08
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.971",
+   "change": "▲ 0.076 (+1.55%)",
+   "cls": "up",
+   "value": 4.971
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "21.14",
+   "change": "▲ 0.76 (+3.73%)",
+   "cls": "up",
+   "value": 21.14
+  }
+ ],
+ "calendar": [
+  {
+   "time": "10:53",
+   "passed": true,
+   "country": "JPY",
+   "title": "BOJ Policy Rate",
+   "forecast": "<1.50%",
+   "previous": "<1.25%"
+  },
+  {
+   "time": "10:53",
+   "passed": true,
+   "country": "JPY",
+   "title": "Monetary Policy Statement",
+   "forecast": "-",
+   "previous": "-"
+  },
+  {
+   "time": "14:30",
+   "passed": true,
+   "country": "JPY",
+   "title": "BOJ Press Conference",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "points": 2675,
+   "comments": 550
+  },
+  {
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "points": 1807,
+   "comments": 514
+  },
+  {
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "points": 1468,
+   "comments": 406
+  },
+  {
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "points": 1304,
+   "comments": 332
+  },
+  {
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "points": 911,
+   "comments": 529
+  },
+  {
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "points": 700,
+   "comments": 272
+  },
+  {
+   "title": "Unshredding the Epstein Files",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
+   "points": 621,
+   "comments": 233
+  },
+  {
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "points": 575,
+   "comments": 340
+  },
+  {
+   "title": "Google Search now forcing login after 30 results",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "points": 477,
+   "comments": 270
+  },
+  {
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "points": 452,
+   "comments": 216
+  },
+  {
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "points": 362,
+   "comments": 105
+  },
+  {
+   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "points": 353,
+   "comments": 382
+  }
+ ]
+}
