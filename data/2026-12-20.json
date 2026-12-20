@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-20",
+ "updated": "2026-12-20 16:33",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,677.90",
+   "change": "▼ 56.70 (-1.52%)",
+   "cls": "down",
+   "value": 3677.9
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.29",
+   "change": "▲ 0.24 (+0.23%)",
+   "cls": "up",
+   "value": 106.29
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.979",
+   "change": "▲ 0.008 (+0.16%)",
+   "cls": "up",
+   "value": 4.979
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "17.39",
+   "change": "▼ 2.99 (-14.67%)",
+   "cls": "down",
+   "value": 17.39
+  }
+ ],
+ "calendar": [],
+ "summary": null,
+ "tech": "* **Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code**：這是一則探討 Anthropic 模型因安全過度防護而全面拒絕處理生物學相關程式碼的社群討論，值得注意是因為 AI 廠商日益嚴格的「過度對齊（Over-alignment）」政策已開始實質阻礙生醫領域的正常軟體開發與科學研究流程。\n* **MIT + NO CLAUDE License (MITNC-1.0)**：這是一個基於 MIT 開源條款修改、特別明文禁止 Anthropic 及其 Claude 模型使用受保護代碼的新型授權協議，值得注意是因為它反映了開源開發者社群對特定 AI 巨頭訓練抓取與安全限制政策所採取的具體法律反制行動。\n* **1Password to stop using Linux devices after fake job interview led to breach**：這是知名資安工具 1Password 因員工遭假面試社交工程攻擊滲透後宣布將逐步停用 Linux 端點裝置的資安事件，值得注意是因為這凸顯了軟體企業在內部端點安全管理上的嚴峻挑戰，以及駭客如何針對工程人員偏好的作業系統漏洞發動針對性攻擊。\n* **Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s**：這是一個推論速度高達每秒 812 tokens 且無內容審查的 DeepSeek 衍生模型服務發布，值得注意是因為它展現了開源模型在超高吞吐量與極致推論成本優化上的重大突破，為尋求高性價比後端的開發者提供了商用 API 以外的強力替代方案。\n* **Don't pay Claude API rates**：這是一份分享如何透過架構設計、中繼代理與模型路由策略來規避直接支付昂貴 Claude API 費用的技術實務指南，值得注意是因為在 LLM 應用邁向規模化部署的當下，此方案切中了工程團隊最關心的推論成本控制痛點。",
+ "hackernews": [
+  {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "points": 2363,
+   "comments": 800
+  },
+  {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "points": 1873,
+   "comments": 443
+  },
+  {
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "points": 1417,
+   "comments": 442
+  },
+  {
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "points": 727,
+   "comments": 333
+  },
+  {
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "points": 632,
+   "comments": 111
+  },
+  {
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "points": 351,
+   "comments": 314
+  },
+  {
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "points": 339,
+   "comments": 41
+  },
+  {
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "points": 334,
+   "comments": 135
+  },
+  {
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "points": 315,
+   "comments": 154
+  },
+  {
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "points": 271,
+   "comments": 53
+  },
+  {
+   "title": "ADHD Simulator",
+   "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+   "points": 270,
+   "comments": 154
+  },
+  {
+   "title": "Notes from atop the A.I. summit",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "points": 266,
+   "comments": 154
+  }
+ ]
+}
