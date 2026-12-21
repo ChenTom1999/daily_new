@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-21",
+ "updated": "2026-12-21 17:22",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,663.30",
+   "change": "▼ 14.60 (-0.40%)",
+   "cls": "down",
+   "value": 3663.3
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.28",
+   "change": "▼ 0.01 (-0.01%)",
+   "cls": "down",
+   "value": 106.28
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "4.979",
+   "change": "▲ 0.008 (+0.16%)",
+   "cls": "up",
+   "value": 4.979
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "17.67",
+   "change": "▲ 0.28 (+1.61%)",
+   "cls": "up",
+   "value": 17.67
+  }
+ ],
+ "calendar": [],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "points": 1545,
+   "comments": 623
+  },
+  {
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "points": 1306,
+   "comments": 634
+  },
+  {
+   "title": "It's already too late",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "points": 780,
+   "comments": 720
+  },
+  {
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "points": 763,
+   "comments": 188
+  },
+  {
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "points": 563,
+   "comments": 1173
+  },
+  {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "points": 497,
+   "comments": 221
+  },
+  {
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "points": 457,
+   "comments": 52
+  },
+  {
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "points": 280,
+   "comments": 251
+  },
+  {
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "points": 257,
+   "comments": 135
+  },
+  {
+   "title": "40C3 – Schedule Calendar",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "points": 257,
+   "comments": 52
+  },
+  {
+   "title": "Rome: Rise and Fall – A new C64 strategy game",
+   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+   "points": 215,
+   "comments": 74
+  },
+  {
+   "title": "A 17 year old macOS bug",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "points": 213,
+   "comments": 25
+  }
+ ]
+}
