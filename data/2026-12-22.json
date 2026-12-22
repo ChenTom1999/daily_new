@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-22",
+ "updated": "2026-12-22 17:23",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,612.80",
+   "change": "▼ 23.10 (-0.64%)",
+   "cls": "down",
+   "value": 3612.8
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.05",
+   "change": "▼ 0.11 (-0.10%)",
+   "cls": "down",
+   "value": 106.05
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.010",
+   "change": "▲ 0.031 (+0.62%)",
+   "cls": "up",
+   "value": 5.01
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "17.60",
+   "change": "▲ 0.60 (+3.53%)",
+   "cls": "up",
+   "value": 17.6
+  }
+ ],
+ "calendar": [],
+ "summary": "- 以色列對加薩空襲造成傷亡，中東衝突持續未解，短線為黃金提供地緣政治避險支撐（偏多）。\n- 烏克蘭城市持續遭受俄軍襲擊，東歐戰事僵局未歇，強化市場底層避險買盤意願（偏多）。\n- 美國擴大晶片出口限制並引發歐洲盟友反彈，加劇貿易與地緣政策不確定性，微幅推升避險情緒（偏多）。\n- 美軍在古巴關達那摩灣附近軍演引發區域緊張升溫，增加市場潛在的地緣風險溢價（短線微幅偏多）。",
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "points": 1962,
+   "comments": 568
+  },
+  {
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "points": 1167,
+   "comments": 1270
+  },
+  {
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "points": 812,
+   "comments": 229
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "points": 715,
+   "comments": 247
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "points": 616,
+   "comments": 254
+  },
+  {
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "points": 553,
+   "comments": 112
+  },
+  {
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "points": 518,
+   "comments": 97
+  },
+  {
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "points": 477,
+   "comments": 157
+  },
+  {
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "points": 476,
+   "comments": 135
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "points": 419,
+   "comments": 69
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "points": 378,
+   "comments": 62
+  },
+  {
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "points": 309,
+   "comments": 91
+  }
+ ]
+}
