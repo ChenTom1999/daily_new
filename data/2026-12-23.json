@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-23",
+ "updated": "2026-12-23 17:00",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,621.10",
+   "change": "▲ 13.80 (+0.38%)",
+   "cls": "up",
+   "value": 3621.1
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.30",
+   "change": "▲ 0.14 (+0.13%)",
+   "cls": "up",
+   "value": 106.3
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.010",
+   "change": "▲ 0.031 (+0.62%)",
+   "cls": "up",
+   "value": 5.01
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "17.35",
+   "change": "▲ 0.35 (+2.06%)",
+   "cls": "up",
+   "value": 17.35
+  }
+ ],
+ "calendar": [
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "CAD",
+   "title": "GDP m/m",
+   "forecast": "0.2%",
+   "previous": "-0.3%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "Core PCE Price Index m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "21:30",
+   "passed": false,
+   "country": "USD",
+   "title": "Final GDP q/q",
+   "forecast": "4.3%",
+   "previous": "4.3%"
+  }
+ ],
+ "summary": null,
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "points": 1479,
+   "comments": 304
+  },
+  {
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "points": 1447,
+   "comments": 755
+  },
+  {
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "points": 787,
+   "comments": 87
+  },
+  {
+   "title": "Clint Eastwood has died",
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "points": 652,
+   "comments": 150
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "points": 478,
+   "comments": 53
+  },
+  {
+   "title": "The Blood programming language",
+   "url": "https://github.com/anomalyco/blood",
+   "points": 472,
+   "comments": 238
+  },
+  {
+   "title": "Verified ZDR",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "points": 470,
+   "comments": 211
+  },
+  {
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "points": 433,
+   "comments": 108
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "points": 402,
+   "comments": 193
+  },
+  {
+   "title": "Ask HN: Best book you read in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51008021",
+   "points": 376,
+   "comments": 538
+  },
+  {
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "points": 303,
+   "comments": 72
+  },
+  {
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "points": 161,
+   "comments": 11
+  }
+ ]
+}
