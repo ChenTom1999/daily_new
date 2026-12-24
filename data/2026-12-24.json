@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-24",
+ "updated": "2026-12-24 17:15",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,671.10",
+   "change": "▲ 52.50 (+1.45%)",
+   "cls": "up",
+   "value": 3671.1
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.34",
+   "change": "▼ 0.03 (-0.03%)",
+   "cls": "down",
+   "value": 106.34
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.028",
+   "change": "▲ 0.017 (+0.34%)",
+   "cls": "up",
+   "value": 5.028
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "15.61",
+   "change": "▼ 0.07 (-0.45%)",
+   "cls": "down",
+   "value": 15.61
+  }
+ ],
+ "calendar": [
+  {
+   "time": "11:44",
+   "passed": true,
+   "country": "JPY",
+   "title": "BOJ Gov Ueda Speaks",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "summary": "- 美中同意延長貿易休戰六個月：貿易摩擦降溫提振市場風險偏好，削弱避險買盤，短線對黃金價格偏空。\n- 俄烏實施為期兩天的聖誕節停火：短線戰火暫歇促使地緣避險溢價微幅回吐，可能在短波段限制金價反彈動能（偏空震盪）。\n- 美軍於古巴外海演習升高區域緊張：聯合國呼籲保持冷靜，地緣摩擦隱憂為黃金短線下檔提供潛在避險支撐（偏多）。\n- 美企庫藏股買回達1.2兆美元創新高：美股資金動能強勁帶動風險資產走揚，恐對無孳息資產黃金造成資金分流壓抑（偏空）。",
+ "tech": "- **Beating optimized CUDA with ordinary Rust**：這是一篇探討如何使用標準 Rust 實作在特定運算效能上超越高度最佳化 CUDA 的技術分析，值得注意是因為它展示了現代編譯器與低階系統語言在高效能運算上的巨大潛力，為機器學習硬體加速提供了擺脫 CUDA 綁定的新思考路徑。\n- **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**：這是一款將具備 26B 參數量規模的前沿邏輯推理模型壓縮至僅 4.8 GB 體積的新發布模型，值得注意是因為它大幅降低了深度推理模型的硬體運算與記憶體門檻，讓邊緣裝置與消費級硬體本地部署高階 AI 成為可能。\n- **We are entering the software singularity**：這是一篇探討生成式 AI 爆發如何使軟體邊際生產成本劇降並推動產業走向「軟體奇點」的深度趨勢分析，值得注意是因為它切中工程師的轉型焦慮，指出了未來開發核心將從「撰寫程式碼」轉變為「系統架構驗證與意圖引導」的典範轉移。\n- **Paged Out Issue #10**：這是一份專為系統與安全工程師設計、強調每篇單頁極簡風格的硬核底層技術刊物最新期號，值得注意是因為它涵蓋了大量關於逆向工程、微架構探索與作業系統核心的實戰技巧，是深入理解計算機底層運作的高密度技術資源。",
+ "hackernews": [
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "points": 1101,
+   "comments": 150
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "points": 681,
+   "comments": 975
+  },
+  {
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "points": 444,
+   "comments": 229
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "points": 432,
+   "comments": 195
+  },
+  {
+   "title": "A sonnet for another machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "points": 363,
+   "comments": 368
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "points": 358,
+   "comments": 132
+  },
+  {
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "points": 316,
+   "comments": 114
+  },
+  {
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "points": 234,
+   "comments": 78
+  },
+  {
+   "title": "Paged Out Issue #10 [pdf]",
+   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "points": 227,
+   "comments": 17
+  },
+  {
+   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+   "points": 204,
+   "comments": 110
+  },
+  {
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "points": 172,
+   "comments": 43
+  },
+  {
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "points": 168,
+   "comments": 51
+  }
+ ]
+}
