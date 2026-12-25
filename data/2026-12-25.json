@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-25",
+ "updated": "2026-12-25 17:20",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,646.70",
+   "change": "▲ 28.10 (+0.78%)",
+   "cls": "up",
+   "value": 3646.7
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.06",
+   "change": "▼ 0.31 (-0.29%)",
+   "cls": "down",
+   "value": 106.06
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.028",
+   "change": "▲ 0.000 (+0.00%)",
+   "cls": "up",
+   "value": 5.028
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "14.82",
+   "change": "▼ 0.86 (-5.48%)",
+   "cls": "down",
+   "value": 14.82
+  }
+ ],
+ "calendar": [],
+ "summary": "- 俄烏聖誕短暫停火但前線維持高度戒備：地緣緊張短線微幅降溫恐壓制追價動能，但停火脆弱令黃金下檔仍具避險支撐，預期走勢偏向區間震盪。\n- 日本防衛預算大增48%創歷史新高：反映東亞軍備競賽與地緣不確定性長期化，在中長期層面有助於支撐黃金的結構性避險買盤。\n- 巴基斯坦葬禮自殺炸彈攻擊釀至少19死：南亞突發區域安全事件推升邊際風險意識，短線對金價具輕微避險提振作用。\n- 跨國網攻頻傳引發加拿大民眾搶提現金：突顯數位與金融系統性風險擔憂，市場防守情緒升溫，微幅利多實體防禦性資產（如黃金）。",
+ "tech": null,
+ "hackernews": [
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "points": 1508,
+   "comments": 525
+  },
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "points": 1381,
+   "comments": 166
+  },
+  {
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "points": 1297,
+   "comments": 395
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "points": 1200,
+   "comments": 722
+  },
+  {
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "points": 1033,
+   "comments": 142
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "points": 830,
+   "comments": 1080
+  },
+  {
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "points": 524,
+   "comments": 161
+  },
+  {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "points": 495,
+   "comments": 225
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "points": 490,
+   "comments": 148
+  },
+  {
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
+   "points": 295,
+   "comments": 82
+  },
+  {
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "points": 267,
+   "comments": 93
+  },
+  {
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "points": 260,
+   "comments": 449
+  }
+ ]
+}
