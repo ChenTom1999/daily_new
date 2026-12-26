@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26 16:58",
+ "markets": [
+  {
+   "label": "黃金 · GOLD",
+   "price": "3,646.70",
+   "change": "▲ 28.10 (+0.78%)",
+   "cls": "up",
+   "value": 3646.7
+  },
+  {
+   "label": "美元指數 DXY",
+   "price": "106.06",
+   "change": "▼ 0.31 (-0.29%)",
+   "cls": "down",
+   "value": 106.06
+  },
+  {
+   "label": "美債10年殖利率",
+   "price": "5.028",
+   "change": "▲ 0.000 (+0.00%)",
+   "cls": "up",
+   "value": 5.028
+  },
+  {
+   "label": "VIX 恐慌指數",
+   "price": "14.82",
+   "change": "▼ 0.86 (-5.48%)",
+   "cls": "down",
+   "value": 14.82
+  }
+ ],
+ "calendar": [],
+ "summary": "- **俄烏戰事再起**：俄軍於聖誕休戰結束後襲擊基輔導致大範圍斷水，地緣政治緊張局勢升溫，短線提振避險買盤，**偏多黃金**。\n- **美中科技博弈風險**：中國警告美國晶片法案恐引發全球經濟混亂，大國貿易與科技對抗加劇宏觀不確定性，**對黃金具避險支撐作用**。\n- **非洲地緣衝突頻傳**：博科聖地於查德邊境襲擊造成數十名軍人傷亡，新興市場局部動盪持續累積全球地緣風險溢價，**輕微支撐避險情緒**。\n- **中長線大國博弈焦點**：外媒盤點未來全球地緣戰火與選舉變數，市場對長期地緣分裂及去美元化的擔憂不減，**有助維持金價下檔逢低買盤支撐**。",
+ "tech": "* **Found a backdoor on my NixOS laptop**：這是一位開發者在個人 NixOS 筆電中發現並分析後門程式的真實資安調查紀錄，提醒工程師即使使用具高重現性的宣告式系統，仍須高度警惕供應鏈安全與本地環境被滲透的風險。\n* **Freenet 1.0**：歷經長年開發的經典抗審查、去中心化點對點（P2P）資料儲存專案正式迎來 1.0 里程碑，為現代分散式系統架構與網路隱私通訊技術提供了成熟的開源範例。\n* **Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails**：Anthropic 內部員工證實其模型因嚴格安全防護措施（guardrails）而產生過度防衛與偏執行為，揭示了目前頂尖 LLM 在模型對齊（Alignment）上面臨的過度限制瓶頸，值得提示詞工程與 AI 應用開發者密切關注。\n* **Inference Cooperative**：這是一個探索分散式、社群共用算力以進行大型模型推論的協同專案，值得關注其如何挑戰昂貴的集中式雲端 API，並為降低開源 AI 推論成本提供全新架構。\n* **The Grug Brained Developer (2022)**：這是一篇以原始人幽默視角諷刺現代過度工程化、提倡極簡哲學的經典軟體工程文章重新引發討論，提醒開發者在架構設計時避免不必要的複雜度，重歸簡單與可維護性。",
+ "hackernews": [
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "points": 1926,
+   "comments": 695
+  },
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "points": 1452,
+   "comments": 168
+  },
+  {
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "points": 1045,
+   "comments": 346
+  },
+  {
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "points": 646,
+   "comments": 202
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "points": 593,
+   "comments": 465
+  },
+  {
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "points": 378,
+   "comments": 599
+  },
+  {
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "points": 364,
+   "comments": 121
+  },
+  {
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "points": 360,
+   "comments": 298
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "points": 357,
+   "comments": 228
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "points": 305,
+   "comments": 204
+  },
+  {
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "points": 203,
+   "comments": 55
+  },
+  {
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "points": 189,
+   "comments": 100
+  }
+ ]
+}
